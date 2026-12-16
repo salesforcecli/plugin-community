@@ -1,3 +1,9 @@
+## [4.0.34](https://github.com/salesforcecli/plugin-community/compare/4.0.33...4.0.34) (2026-12-16)
+
+### Bug Fixes
+
+- **deps:** bump semver from 5.7.2 to 5.7.3 ([59f9b27](https://github.com/salesforcecli/plugin-community/commit/59f9b2764f15bd515bf92827c78cbdf0fbb01713))
+
 ## [4.0.33](https://github.com/salesforcecli/plugin-community/compare/4.0.32...4.0.33) (2026-12-12)
 
 ### Bug Fixes
