@@ -1355,13 +1355,13 @@
     "@pnpm/network.ca-file" "^1.0.1"
     config-chain "^1.1.11"
 
-"@salesforce/cli-plugins-testkit@^5.3.96":
-  version "5.3.96"
-  resolved "https://registry.yarnpkg.com/@salesforce/cli-plugins-testkit/-/cli-plugins-testkit-5.3.96.tgz#d4e85f3e126a36c819ef05e4b93b55ff3c13c215"
-  integrity sha512-gqeT4PPsmZQplfPTeNJSPOrk0g8Ee3ghjZPtZ3JxWLC1nYS7l4r4iJXlrTA2p48WxEgSEfP2bfCBu6vvCiVJSg==
+"@salesforce/cli-plugins-testkit@^5.3.100":
+  version "5.3.100"
+  resolved "https://registry.yarnpkg.com/@salesforce/cli-plugins-testkit/-/cli-plugins-testkit-5.3.100.tgz#354bd24b0f48ec32837fafa84286d882c1acafd8"
+  integrity sha512-rbn6FF+9Hq2u6uC2Iu5LBH9PlwGkE8BvHt41+CNiRCkPECQkW9wlTsN6/zpITwNVVEDa7nXRVCHTd8BgwgUIEw==
   dependencies:
-    "@salesforce/core" "^9.6.0"
-    "@salesforce/kit" "^4.0.10"
+    "@salesforce/core" "^9.6.6"
+    "@salesforce/kit" "^4.0.12"
     "@salesforce/ts-types" "^3.2.4"
     "@types/shelljs" "^0.10.0"
     debug "^4.4.3"
@@ -1396,7 +1396,7 @@
     ts-retry-promise "^0.8.1"
     zod "^4.1.12"
 
-"@salesforce/core@^9.1.10", "@salesforce/core@^9.6.0", "@salesforce/core@^9.6.6":
+"@salesforce/core@^9.1.10", "@salesforce/core@^9.6.6":
   version "9.6.6"
   resolved "https://registry.yarnpkg.com/@salesforce/core/-/core-9.6.6.tgz#9e5f81f1289af9ac061b131f8583aceaa30b3072"
   integrity sha512-sK9cyoiWzAujCZN95EbUmTvNW05cZW6HeOJA+BNUx5J5ilnD8e9AM/LeTiApepcg0PmL7KAzMfHMYGgijsnBYQ==
