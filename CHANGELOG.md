@@ -1,3 +1,9 @@
+## [4.0.38](https://github.com/salesforcecli/plugin-community/compare/4.0.37...4.0.38) (2027-01-01)
+
+### Bug Fixes
+
+- **deps:** bump js-yaml from 3.15.2 to 3.15.3 ([8125e7c](https://github.com/salesforcecli/plugin-community/commit/8125e7c74036039437cf6e9bb7e04c56f2c36506))
+
 ## [4.0.37](https://github.com/salesforcecli/plugin-community/compare/4.0.36...4.0.37) (2027-01-01)
 
 ### Bug Fixes
