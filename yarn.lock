@@ -1216,7 +1216,7 @@
     "@nodelib/fs.scandir" "2.1.5"
     fastq "^1.6.0"
 
-"@oclif/core@^5.0.0", "@oclif/core@^5.1.17", "@oclif/core@^5.1.18", "@oclif/core@^5.1.20":
+"@oclif/core@^5.0.0", "@oclif/core@^5.1.18", "@oclif/core@^5.1.20":
   version "5.1.23"
   resolved "https://registry.yarnpkg.com/@oclif/core/-/core-5.1.23.tgz#7fa7c2338d203889ace12f50890b92a6b6b9caab"
   integrity sha512-ee4UKoNqeO3MMCDdVqIgzki0NL79xGaGqJJPR9YETrjHei5GK7f65yHRePgGh89DO5z/CGecZnpcgSpMox/epQ==
@@ -1447,15 +1447,15 @@
   dependencies:
     "@salesforce/ts-types" "^3.2.4"
 
-"@salesforce/plugin-command-reference@^3.1.170":
-  version "3.1.170"
-  resolved "https://registry.yarnpkg.com/@salesforce/plugin-command-reference/-/plugin-command-reference-3.1.170.tgz#e5f01a991b6998ac6e6d5957753f68fb47a84be2"
-  integrity sha512-gYBk4O0iwaBD3BjgGfPbEnnnEkYnWGCeUb7nmL0yh8K+NiAJmk+xEpaKNp1qxi0PCiMebuAXT9y7pQOkeDeoag==
+"@salesforce/plugin-command-reference@^3.1.174":
+  version "3.1.174"
+  resolved "https://registry.yarnpkg.com/@salesforce/plugin-command-reference/-/plugin-command-reference-3.1.174.tgz#c45b2353c24d53fb66a45239ed2ebe95f7efe09a"
+  integrity sha512-hO/4eOzzhijd7Vy8QAmnJ+MWMC5Hg825pbJC/7epJjSFVZPN89Ym5yqFVhu2yERdZYhRcM3IUmibtekbipOaqg==
   dependencies:
-    "@oclif/core" "^5.1.17"
-    "@salesforce/core" "^9.6.6"
+    "@oclif/core" "^5.1.18"
+    "@salesforce/core" "^9.8.3"
     "@salesforce/kit" "^4.0.12"
-    "@salesforce/sf-plugins-core" "^13.0.9"
+    "@salesforce/sf-plugins-core" "^13.0.15"
     "@salesforce/ts-types" "^3.2.2"
     chalk "^5.6.2"
     debug "^4.4.3"
@@ -1466,7 +1466,7 @@
   resolved "https://registry.yarnpkg.com/@salesforce/prettier-config/-/prettier-config-0.0.5.tgz#ed18e79a7096ecd48b5c3bf6c0313010a0270555"
   integrity sha512-inVWAPcL0Ryv8Dfyvm3eYB6lUl8zgEEFHMsTgshcLL+Vx396UAcuU8MsGOSnDD7dQ7pBNjfRVojF+312E9Q7mw==
 
-"@salesforce/sf-plugins-core@^13.0.15", "@salesforce/sf-plugins-core@^13.0.9":
+"@salesforce/sf-plugins-core@^13.0.15":
   version "13.0.15"
   resolved "https://registry.yarnpkg.com/@salesforce/sf-plugins-core/-/sf-plugins-core-13.0.15.tgz#5ce75ecb38a62c577ebf05b220d553cec5f75033"
   integrity sha512-C8v/SIJE9/VYefdR2SwCGGAFDuO3NxyLhra4KIeOoX3tBZZwf1mzIvZhVYilsgmSRj1iGmoJfr/RBComfZkjlw==
